@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>School Uniform Shop - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f9fa; }             /* Light Gray */
+    header { background: #0d6efd; color: #fff; padding: 20px 0; } /* Blue, White text */
+    aside { background: #e9ecef; padding: 15px; border-radius: 6px; } /* Light Gray */
+    footer { background: #212529; color: #fff; padding: 15px 0; text-align: center; } /* Dark Gray/Black, White text */
+  .product-card {
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    }
+    .product-card img {
+      width: 100%;
+  height: 220px; /* slightly taller for better visibility */
+  object-fit: contain; /* show the full image */
+  background-color: #f8f9fa; /* light gray background for empty space */
+  padding: 10px; /* keeps spacing around images */
+    }
+    #uniformCarousel img {
+    transition: transform 4s ease-in-out;
+  }
+  #uniformCarousel .carousel-item.active img {
+    transform: scale(1.02); /* slight motion for life */
+  }
+  .carousel-caption {
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+  }
+  .btn-buy {
+      background-color: #0d6efd;
+      border: none;
+      color: white;
+      transition: all 0.3s ease;
+      border-radius: 8px;
+    }
+    .btn-buy:hover {
+      background-color: #084298;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="text-center">
+    <div class="container">
+      <h1 class="mb-0">School Uniform Shop</h1>
+      <small>Your trusted store for quality uniforms</small>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Uniforms</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="protuct.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about us.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact us.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Main -->
+  <main class="container my-4">
+    <div class="row">
+      <section class="col-md-8">
+        <h2>Welcome to Our Shop</h2>
+        <p>We provide high-quality, comfortable, and affordable school uniforms for students of all ages. Browse our collection of shirts, trousers, skirts, ties, and more.</p>
+        <a href="protuct.html" class="btn btn-primary">Shop Now</a>
+      </section>
+
+      <aside class="col-md-4">
+        <div class="aside">
+          <h5>Special Offers</h5>
+          <ul>
+            <li>Back-to-school discount 20%</li>
+            <li>Free delivery above $50</li>
+            <li>Custom embroidery available</li>
+          </ul>
+          <p class="mt-3"><strong>Quick Contact:</strong><br><a href="contact us.html">Contact Us</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+    <!-- Slider -->
+  <div id="uniformCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Habib Public School 3.jpg" class="d-block w-100" alt="School Uniform 1" style="object-fit: contain; height: 500px; background-color: #000;">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="fw-bold text-white">Quality Uniforms for Every School</h2>
+        <p class="lead text-white-50">Trusted by schools and parents for over a decade</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="Habib Public School 4.jpg" class="d-block w-100" alt="School Uniform 2" style="object-fit: contain; height: 500px; background-color: #000;">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="fw-bold text-white">Comfort Meets Style</h2>
+        <p class="lead text-white-50">Designed for confidence and durability</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="Mama Parsi School 3.jpg" class="d-block w-100" alt="School Uniform 3" style="object-fit: contain; height: 500px; background-color: #000;">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="fw-bold text-white">Affordable & Reliable</h2>
+        <p class="lead text-white-50">Uniforms that last all year long</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#uniformCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#uniformCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+  </button>
+</div>
+    <!-- Card -->
+ <div>
+  <h1>Protuct of our Company</h1>
+ </div>
+
+ <!-- Karachi Public School -->
+    <h2 class="mb-3">Karachi Public School</h2>
+    <div class="row g-4 mb-5">
+      <div class="col-md-3"><div class="card product-card"><img src="Karachi Public School 1.jpg"><div class="card-body text-center"><h5>Karachi Public Regular Uniform</h5><p>$20</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Karachi Public School 2.jpg"><div class="card-body text-center"><h5>Karachi Public Regular Winter Brazzer</h5><p>$22</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Karachi Public School 3.jpg"><div class="card-body text-center"><h5>Karachi Public P.T Winter Sweater</h5><p>$18</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Karachi Public School 4.jpg"><div class="card-body text-center"><h5>Karachi Public School Dress Coat Set</h5><p>$25</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+    </div>
+
+    <!-- Mama Parsi -->
+    <h2 class="mb-3">Mama Parsi School</h2>
+    <div class="row g-4 mb-5">
+      <div class="col-md-3"><div class="card product-card"><img src="Mama Parsi School 1.jpg"><div class="card-body text-center"><h5>Mama Parsi Matric Passout Gown</h5><p>$20</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Mama Parsi School 2.jpg"><div class="card-body text-center"><h5>Card 2</h5><p>$22</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Mama Parsi School 3.jpg"><div class="card-body text-center"><h5>Mama Parsi Regular Uniform with Different Color tie for Different Houses</h5><p>$18</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Mama Parsi School 4.jpg"><div class="card-body text-center"><h5>Card 4</h5><p>$25</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+    </div>
+
+    <!-- City School -->
+    <h2 class="mb-3">City School</h2>
+    <div class="row g-4 mb-5">
+      <div class="col-md-3"><div class="card product-card"><img src="City School 1.jpg"><div class="card-body text-center"><h5>City School Regular Uniform</h5><p>$20</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="City School 2.jpg"><div class="card-body text-center"><h5>City School Coat</h5><p>$22</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="City School 3.jpg"><div class="card-body text-center"><h5>City School Shirts</h5><p>$18</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="City School 4.jpg"><div class="card-body text-center"><h5>City School Winter Sweater</h5><p>$25</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+    </div>
+
+    <!-- Primerose -->
+    <h2 class="mb-3">Primerose Public School</h2>
+    <div class="row g-4 mb-5">
+      <div class="col-md-3"><div class="card product-card"><img src="Primerose Public School 1.jpg"><div class="card-body text-center"><h5>Primerose Public Preprimary Regular Uniform</h5><p>$20</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Primerose Public School 2.jpg"><div class="card-body text-center"><h5>Primerose Public School Uniform</h5><p>$22</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Primerose Public School 3.jpg"><div class="card-body text-center"><h5>Primerose Public School Sweater</h5><p>$18</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="Primerose Public School 4.jpg"><div class="card-body text-center"><h5>Primerose Public Teakwondo Uniform</h5><p>$25</p><a href="buyer.html" class="btn btn-buy w-100">Buy Now</a></div></div></div>
+    </div>
+  </main>
+    
+
+  <!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Newsletter Signup -->
+      <div class="col-md-4 mb-4">
+        <h5>Do not Miss Out</h5>
+        <p>Sign up for the latest updates, discounts, and school uniform offers.</p>
+        <form>
+          <div class="mb-2">
+            <input type="email" class="form-control" placeholder="Enter Your Email Address*" required>
+          </div>
+          <div class="mb-2">
+            <input type="date" class="form-control" placeholder="Birthday (MM/DD/YYYY)">
+          </div>
+          <button type="submit" class="btn btn-outline-light w-100">Sign Up</button>
+        </form>
+      </div>
+
+      <!-- Company -->
+      <div class="col-md-2 mb-4">
+        <h6>Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="about us.html" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="index.html" class="text-white text-decoration-none">Our Story</a></li>
+          <li class="nav-item"><a class="nav-link active" href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Service -->
+      <div class="col-md-3 mb-4">
+        <h6>Customer Service</h6>
+        <ul class="list-unstyled">
+          <li><a href="contact us.html" class="text-white text-decoration-none">Contact Us</a></li>
+          <li><a href="faq.html" class="text-white text-decoration-none">FAQs</a></li>
+          <li><a href="order-tracking.html" class="text-white text-decoration-none">Order Tracking</a></li>
+        </ul>
+      </div>
+
+      <!-- More to Explore -->
+      <div class="col-md-3 mb-4">
+        <h6>More to Explore</h6>
+        <ul class="list-unstyled">
+          <li><a href="protuct.html" class="text-white text-decoration-none">Uniform Collection</a></li>
+          <li><a href="special offers.html" class="text-white text-decoration-none">Special Offers</a></li>
+          <li><a href="size guide.html" class="text-white text-decoration-none">Size Guide</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="text-center mb-3">
+      <a href="https://www.facebook.com/" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="https://twitter.com/" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+      <a href="https://www.instagram.com/" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.youtube.com/" class="text-white"><i class="bi bi-youtube"></i></a>
+    </div>
+
+    <!-- Bottom Line -->
+    <div class="text-center small">
+      <a href="privacy.html" class="text-white text-decoration-none me-3">Privacy</a>
+      <a href="terms.html" class="text-white text-decoration-none me-3">Terms</a>
+      <a href="site map.html" class="text-white text-decoration-none">Site Map</a>
+      <p class="mt-2 mb-0">&copy; 2025 School Uniform Shop. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap Icons (for social media icons) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Auto-set active nav link based on filename -->
+  <script>
+    (function setActiveNav(){
+      const file = location.pathname.split('/').pop() || 'index.html';
+      document.querySelectorAll('.navbar-nav .nav-link').forEach(a => {
+        // Remove any existing active classes
+        a.classList.remove('active');
+        // Compare href filename to current file
+        const href = a.getAttribute('href');
+        if (href === file) a.classList.add('active');
+      });
+    })();
+  </script>
+</body>
+</html>

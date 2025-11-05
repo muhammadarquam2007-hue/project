@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feedback - School Uniform Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 40px 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    footer {
+      background: #212529;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 50px;
+    }
+
+    .form-container {
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .rating {
+      display: flex;
+      justify-content: center;
+      gap: 5px;
+      direction: rtl;
+    }
+
+    .rating input { display: none; }
+
+    .rating label {
+      font-size: 2rem;
+      color: #ccc;
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+
+    .rating input:checked ~ label,
+    .rating label:hover,
+    .rating label:hover ~ label {
+      color: gold;
+    }
+
+    .btn-primary {
+      background-color: #0d6efd;
+      border: none;
+      transition: background-color 0.3s;
+    }
+
+    .btn-primary:hover {
+      background-color: #084298;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 1.8rem; }
+      .form-container { padding: 20px; }
+      .rating label { font-size: 1.6rem; }
+    }
+
+    @media (max-width: 576px) {
+      header { padding: 25px 10px; }
+      header small { font-size: 0.9rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Customer Feedback</h1>
+      <small>We value your thoughts and experience — help us serve you better!</small>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Uniforms</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="protuct.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about us.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact us.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Feedback Form -->
+  <main class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10 col-sm-12">
+        <div class="form-container">
+          <h3 class="text-center mb-4">Share Your Experience</h3>
+          <form id="feedbackForm" novalidate>
+            
+            <!-- Full Name -->
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" name="name" pattern="^[A-Za-z\s]{3,40}$"
+                title="Name must contain only letters and spaces (3–40 characters)" required>
+              <div class="invalid-feedback">Enter a valid name (letters and spaces only).</div>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" name="email" pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
+                title="Enter a valid email address" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+
+            <!-- Rating -->
+            <div class="mb-3 text-center">
+              <label class="form-label d-block">Rate Our Service</label>
+              <div class="rating">
+                <input type="radio" name="rating" id="star5" value="5" required><label for="star5">★</label>
+                <input type="radio" name="rating" id="star4" value="4"><label for="star4">★</label>
+                <input type="radio" name="rating" id="star3" value="3"><label for="star3">★</label>
+                <input type="radio" name="rating" id="star2" value="2"><label for="star2">★</label>
+                <input type="radio" name="rating" id="star1" value="1"><label for="star1">★</label>
+              </div>
+            </div>
+
+            <!-- Feedback Message -->
+            <div class="mb-3">
+              <label class="form-label">Your Feedback</label>
+              <textarea class="form-control" name="message" rows="5" minlength="10" maxlength="500" required
+                title="Feedback must be between 10 and 500 characters"></textarea>
+              <div class="invalid-feedback">Feedback must be 10–500 characters long.</div>
+            </div>
+
+            <!-- Submit Button -->
+            <button class="btn btn-primary w-100" type="submit">Submit Feedback</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white pt-5 pb-3 mt-auto">
+    <div class="container">
+      <div class="row">
+
+        <!-- Newsletter -->
+        <div class="col-md-4 mb-4">
+          <h5>Do not Miss Out</h5>
+          <p>Sign up for the latest updates, discounts, and school uniform offers.</p>
+          <form>
+            <div class="mb-2">
+              <input type="email" class="form-control" placeholder="Enter Your Email Address*" required>
+            </div>
+            <div class="mb-2">
+              <input type="date" class="form-control" placeholder="Birthday (MM/DD/YYYY)">
+            </div>
+            <button type="submit" class="btn btn-outline-light w-100">Sign Up</button>
+          </form>
+        </div>
+
+        <!-- Company -->
+        <div class="col-md-2 mb-4">
+          <h6>Company</h6>
+          <ul class="list-unstyled">
+            <li><a href="about us.html" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="index.html" class="text-white text-decoration-none">Our Story</a></li>
+            <li class="nav-item"><a class="nav-link active" href="feedback.html">Feedback</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="col-md-3 mb-4">
+          <h6>Customer Service</h6>
+          <ul class="list-unstyled">
+            <li><a href="contact us.html" class="text-white text-decoration-none">Contact Us</a></li>
+            <li><a href="faq.html" class="text-white text-decoration-none">FAQs</a></li>
+            <li><a href="order-tracking.html" class="text-white text-decoration-none">Order Tracking</a></li>
+          </ul>
+        </div>
+
+        <!-- More to Explore -->
+        <div class="col-md-3 mb-4">
+          <h6>More to Explore</h6>
+          <ul class="list-unstyled">
+            <li><a href="protuct.html" class="text-white text-decoration-none">Uniform Collection</a></li>
+            <li><a href="special offers.html" class="text-white text-decoration-none">Special Offers</a></li>
+            <li><a href="size guide.html" class="text-white text-decoration-none">Size Guide</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Social -->
+    <div class="text-center mb-3">
+      <a href="https://www.facebook.com/" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="https://twitter.com/" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+      <a href="https://www.instagram.com/" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.youtube.com/" class="text-white"><i class="bi bi-youtube"></i></a>
+    </div>
+
+      <!-- Bottom -->
+      <div class="text-center small">
+        <a href="privacy.html" class="text-white text-decoration-none me-3">Privacy</a>
+        <a href="terms.html" class="text-white text-decoration-none me-3">Terms</a>
+        <a href="site map.html" class="text-white text-decoration-none">Site Map</a>
+        <p class="mt-2 mb-0">&copy; 2025 School Uniform Shop. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // High-class Validation System
+    (function() {
+      'use strict';
+      const form = document.getElementById('feedbackForm');
+      form.addEventListener('submit', function(event) {
+        if (!form.checkValidity()) {
+          event.preventDefault();
+          event.stopPropagation();
+        } else {
+          event.preventDefault();
+          alert('✅ Thank you for your valuable feedback! It has been successfully recorded.');
+          form.reset();
+        }
+        form.classList.add('was-validated');
+      });
+    })();
+  </script>
+</body>
+</html>

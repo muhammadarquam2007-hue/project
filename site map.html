@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Map</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <style>
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .container-custom {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .image-box img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 30px;
+      width: 1000px;
+    }
+
+    .text-box {
+      max-width: 500px;
+      font-size: 16px;
+      line-height: 1.6;
+      
+    }
+
+    @media (max-width: 992px) {
+      .container-custom {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .image-box img {
+        width: 100%;
+      }
+
+      .text-box {
+        max-width: 90%;
+      }
+    }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Uniforms</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="protuct.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about us.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact us.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container my-5 flex-grow-1">
+    <h1 class="mb-4">Site Map</h1>
+    <p>Browse the links below for quick access to all pages.</p>
+
+    <!-- Backup Text Links -->
+    <ul class="list-group">
+      <li class="list-group-item"><a href="index.html">Home</a></li>
+      <li class="list-group-item"><a href="protuct.html">Products</a></li>
+      <li class="list-group-item"><a href="about us.html">About Us</a></li>
+      <li class="list-group-item"><a href="contact us.html">Contact Us</a></li>
+    </ul>
+  </main>
+
+      <map name="sitemapMap">
+        <area shape="rect" coords="50,50,150,100" href="index.html" alt="Home">
+        <area shape="rect" coords="200,50,300,100" href="protuct.html" alt="Products">
+        <area shape="rect" coords="350,50,450,100" href="about us.html" alt="About Us">
+        <area shape="rect" coords="50,150,150,200" href="contact us.html" alt="Contact Us">
+      </map>
+    </div>
+  </section> 
+ <!-- Google Map -->
+  <div class="container mb-5">
+    <h3 class="text-center mb-3">Find Us on Map</h3>
+    <div class="ratio ratio-16x9">
+      <iframe 
+        src="https://www.google.com/maps?q=Plot%20%2321%20School%20Street%20Saddar%20Karachi%20Pakistan&output=embed" 
+        width="100%" height="400" style="border:0;" allowfullscreen loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+  <!-- Progress Bar -->
+              <h6 class="mb-2">Delivery Progress</h6>
+              <div class="progress mb-2" style="height: 25px;">
+                <div id="progressBar" class="progress-bar bg-success" role="progressbar" style="width: 0%;">0%</div>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span class="progress-step">Order Placed</span>
+                <span class="progress-step">Shipped</span>
+                <span class="progress-step">Out for Delivery</span>
+                <span class="progress-step">Delivered</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+    <!-- Footer -->
+  <footer class="bg-dark text-white pt-5 pb-3 mt-auto">
+    <div class="container">
+      <div class="row">
+
+        <!-- Newsletter -->
+        <div class="col-md-4 mb-4">
+          <h5>Do not Miss Out</h5>
+          <p>Sign up for the latest updates, discounts, and school uniform offers.</p>
+          <form>
+            <div class="mb-2">
+              <input type="email" class="form-control" placeholder="Enter Your Email Address*" required>
+            </div>
+            <div class="mb-2">
+              <input type="date" class="form-control" placeholder="Birthday (MM/DD/YYYY)">
+            </div>
+            <button type="submit" class="btn btn-outline-light w-100">Sign Up</button>
+          </form>
+        </div>
+
+        <!-- Company -->
+        <div class="col-md-2 mb-4">
+          <h6>Company</h6>
+          <ul class="list-unstyled">
+            <li><a href="about us.html" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="index.html" class="text-white text-decoration-none">Our Story</a></li>
+            <li class="nav-item"><a class="nav-link active" href="feedback.html">Feedback</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="col-md-3 mb-4">
+          <h6>Customer Service</h6>
+          <ul class="list-unstyled">
+            <li><a href="contact us.html" class="text-white text-decoration-none">Contact Us</a></li>
+            <li><a href="faq.html" class="text-white text-decoration-none">FAQs</a></li>
+            <li><a href="order-tracking.html" class="text-white text-decoration-none">Order Tracking</a></li>
+          </ul>
+        </div>
+
+        <!-- More to Explore -->
+        <div class="col-md-3 mb-4">
+          <h6>More to Explore</h6>
+          <ul class="list-unstyled">
+            <li><a href="protuct.html" class="text-white text-decoration-none">Uniform Collection</a></li>
+            <li><a href="special offers.html" class="text-white text-decoration-none">Special Offers</a></li>
+            <li><a href="size guide.html" class="text-white text-decoration-none">Size Guide</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Social -->
+    <div class="text-center mb-3">
+      <a href="https://www.facebook.com/" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="https://twitter.com/" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+      <a href="https://www.instagram.com/" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.youtube.com/" class="text-white"><i class="bi bi-youtube"></i></a>
+    </div>
+
+      <!-- Bottom -->
+      <div class="text-center small">
+        <a href="privacy.html" class="text-white text-decoration-none me-3">Privacy</a>
+        <a href="terms.html" class="text-white text-decoration-none me-3">Terms</a>
+        <a href="site map.html" class="text-white text-decoration-none">Site Map</a>
+        <p class="mt-2 mb-0">&copy; 2025 School Uniform Shop. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- Javascript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    console.log("Page loaded: About Us");
+  </script>
+</body>
+</html>

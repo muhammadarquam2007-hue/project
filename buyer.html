@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buyer Page - A1 Uniforms</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa; /* light grey */
+    }
+    .form-container {
+      max-width: 700px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    footer {
+      background-color: #003366; /* navy blue */
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+    }
+    .thank-you {
+      display: none;
+      text-align: center;
+      padding: 30px;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #004080; /* blue tone */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="bg-primary text-white text-center py-3">
+    <h1>A1 Uniforms</h1>
+    <p>Buy your school uniforms with trust and comfort</p>
+  </header>
+
+  <!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Uniforms</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="protuct.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about us.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact us.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Main -->
+  <main class="container my-4">
+    <div class="row">
+      <section class="col-md-8">
+        <h2>Welcome to Our Shop</h2>
+        <p>We provide high-quality, comfortable, and affordable school uniforms for students of all ages. Browse our collection of shirts, trousers, skirts, ties, and more.</p>
+        <a href="protuct.html" class="btn btn-primary">Shop Now</a>
+      </section>
+
+
+  <!-- Buyer Form Section -->
+  <div class="form-container">
+    <h2 class="text-center mb-4 text-primary">Buyer Information Form</h2>
+    <form id="buyerForm">
+      <!-- Buyer Details -->
+      <div class="mb-3">
+        <label for="name" class="form-label">Full Name:</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your full name" required pattern="[A-Za-z\s]{3,}">
+      </div>
+
+      <div class="mb-3">
+        <label for="address" class="form-label">Address:</label>
+        <textarea class="form-control" id="address" rows="2" placeholder="Enter your home address for the house delivery" required></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label for="contact" class="form-label">Contact Number:</label>
+        <input type="tel" class="form-control" id="contact" placeholder="e.g. 0300-1234567" required pattern="03[0-9]{9}">
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">Email Address:</label>
+        <input type="email" class="form-control" id="email" placeholder="example@email.com" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="school" class="form-label">School Name:</label>
+        <input type="text" class="form-control" id="school" placeholder="Enter school name" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="product" class="form-label">Product Quality:</label>
+        <select id="product" class="form-select" required>
+          <option value="">Select Quality</option>
+          <option>Standard</option>
+          <option>Premium</option>
+          <option>Luxury</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="size" class="form-label">Size Guide:</label>
+        <select id="size" class="form-select" required>
+          <option value="">Choose Size</option>
+          <option>Small</option>
+          <option>Medium</option>
+          <option>Large</option>
+          <option>Extra Large</option>
+        </select>
+      </div>
+
+      <!-- Order Options -->
+      <div class="mb-3">
+        <label for="payment" class="form-label">Payment Method:</label>
+        <select id="payment" class="form-select" required>
+          <option value="">Choose Payment Method</option>
+          <option>Cash on Delivery</option>
+          <option>Credit/Debit Card</option>
+          <option>Bank Transfer</option>
+        </select>
+      </div>
+
+      <div class="mb-4">
+        <label for="quantity" class="form-label">Quantity:</label>
+        <input type="number" class="form-control" id="quantity" placeholder="Enter quantity" min="1" max="10" required>
+      </div>
+
+      <div class="text-center">
+        <button type="submit" class="btn btn-primary px-5">Place Order</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Thank You Message -->
+  <div class="thank-you" id="thankYouMessage">
+    <p>💙 Thank you for your trust in <strong>A1 Uniforms</strong>.<br>
+    Your order has been received. We appreciate your loyalty and hope our uniforms bring pride and confidence to your school days!</p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Newsletter Signup -->
+      <div class="col-md-4 mb-4">
+        <h5>Do not Miss Out</h5>
+        <p>Sign up for the latest updates, discounts, and school uniform offers.</p>
+        <form>
+          <div class="mb-2">
+            <input type="email" class="form-control" placeholder="Enter Your Email Address*" required>
+          </div>
+          <div class="mb-2">
+            <input type="date" class="form-control" placeholder="Birthday (MM/DD/YYYY)">
+          </div>
+          <button type="submit" class="btn btn-outline-light w-100">Sign Up</button>
+        </form>
+      </div>
+
+      <!-- Company -->
+      <div class="col-md-2 mb-4">
+        <h6>Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="about us.html" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="index.html" class="text-white text-decoration-none">Our Story</a></li>
+          <li class="nav-item"><a class="nav-link active" href="feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Service -->
+      <div class="col-md-3 mb-4">
+        <h6>Customer Service</h6>
+        <ul class="list-unstyled">
+          <li><a href="contact us.html" class="text-white text-decoration-none">Contact Us</a></li>
+          <li><a href="faq.html" class="text-white text-decoration-none">FAQs</a></li>
+          <li><a href="order-tracking.html" class="text-white text-decoration-none">Order Tracking</a></li>
+        </ul>
+      </div>
+
+      <!-- More to Explore -->
+      <div class="col-md-3 mb-4">
+        <h6>More to Explore</h6>
+        <ul class="list-unstyled">
+          <li><a href="protuct.html" class="text-white text-decoration-none">Uniform Collection</a></li>
+          <li><a href="special offers.html" class="text-white text-decoration-none">Special Offers</a></li>
+          <li><a href="size guide.html" class="text-white text-decoration-none">Size Guide</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="text-center mb-3">
+      <a href="https://www.facebook.com/" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="https://twitter.com/" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+      <a href="https://www.instagram.com/" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.youtube.com/" class="text-white"><i class="bi bi-youtube"></i></a>
+    </div>
+
+    <!-- Bottom Line -->
+    <div class="text-center small">
+      <a href="privacy.html" class="text-white text-decoration-none me-3">Privacy</a>
+      <a href="terms.html" class="text-white text-decoration-none me-3">Terms</a>
+      <a href="site map.html" class="text-white text-decoration-none">Site Map</a>
+      <p class="mt-2 mb-0">&copy; 2025 School Uniform Shop. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+  <script>
+    document.getElementById('buyerForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const form = this;
+      if (form.checkValidity()) {
+        form.style.display = 'none';
+        document.getElementById('thankYouMessage').style.display = 'block';
+      } else {
+        form.reportValidity();
+      }
+    });
+  </script>
+
+</body>
+</html>
